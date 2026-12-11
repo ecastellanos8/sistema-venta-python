@@ -26,5 +26,5 @@ print("2. Ver total de venta")
 print("3. Salir")
 if __name__ == "__main__":
     sistema = Controlador()
-    # Ejecución simulada del menú
+    # Ejecución simulada del menu
     sistema.menu_principal()
